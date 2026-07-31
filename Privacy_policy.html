@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Arrowbound | GUNGSA STUDIO</title>
+    <meta name="description" content="Privacy Policy for Arrowbound mobile puzzle game by GUNGSA STUDIO. Learn how we handle your data, Google Play Games integration, and ranking privacy.">
+    <meta name="keywords" content="Arrowbound, Privacy Policy, Gungsa Studio, Mobile Game, Puzzle, Google Play Games">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-deepnight: #0E0C1D;
+            --bg-night: #17142B;
+            --bg-plum: #302552;
+            --color-paper: #FFF9ED;
+            --color-paper-alt: #FFF3D8;
+            --color-ink: #27223B;
+            --color-ink-muted: #574B68;
+            --color-gold: #FFCD67;
+            --color-gold-dark: #D49D28;
+            --color-lavender: #A991FF;
+            --color-border-plaque: #744968;
+            --color-mint: #52D6B8;
+            --color-coral: #FF6F91;
+            
+            --font-heading: 'Outfit', sans-serif;
+            --font-body: 'Plus Jakarta Sans', sans-serif;
+
+            --shadow-plaque: 0 12px 32px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(116, 73, 104, 0.3);
+            --shadow-gold-glow: 0 0 25px rgba(255, 205, 103, 0.35);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-deepnight);
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(169, 145, 255, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 85% 85%, rgba(255, 205, 103, 0.12) 0%, transparent 45%),
+                radial-gradient(circle at 50% 50%, rgba(48, 37, 82, 0.5) 0%, transparent 70%);
+            background-attachment: fixed;
+            color: var(--color-paper);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding-bottom: 60px;
+        }
+
+        /* Ambient Stars Background Animation */
+        .ambient-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .star-particle {
+            position: absolute;
+            background: var(--color-gold);
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: pulse-star 4s infinite ease-in-out;
+        }
+
+        @keyframes pulse-star {
+            0%, 100% { transform: scale(1); opacity: 0.2; }
+            50% { transform: scale(1.6); opacity: 0.7; box-shadow: 0 0 10px var(--color-gold); }
+        }
+
+        /* Container Layout */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Header Styling */
+        header {
+            padding: 50px 0 30px;
+            text-align: center;
+        }
+
+        .brand-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(116, 73, 104, 0.35);
+            border: 1.5px solid var(--color-border-plaque);
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: var(--color-gold);
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(8px);
+        }
+
+        .brand-badge i {
+            font-size: 1rem;
+            color: var(--color-lavender);
+        }
+
+        h1.title {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: 1px;
+            background: linear-gradient(135deg, #FFFFFF 0%, var(--color-paper-alt) 50%, var(--color-gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 12px;
+            text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .subtitle {
+            color: var(--color-lavender);
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 24px;
+        }
+
+        .meta-bar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .meta-pill {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(23, 20, 43, 0.8);
+            border: 1px solid rgba(169, 145, 255, 0.3);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.88rem;
+            color: var(--color-paper);
+        }
+
+        .meta-pill i {
+            color: var(--color-gold);
+        }
+
+        /* Language Toggle Button */
+        .lang-toggle {
+            cursor: pointer;
+            background: linear-gradient(135deg, var(--color-plum) 0%, var(--bg-night) 100%);
+            border: 2px solid var(--color-gold);
+            color: var(--color-gold);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: all 0.25s ease;
+            box-shadow: var(--shadow-gold-glow);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .lang-toggle:hover {
+            transform: translateY(-2px) scale(1.03);
+            background: var(--color-gold);
+            color: var(--color-ink);
+            box-shadow: 0 0 30px rgba(255, 205, 103, 0.6);
+        }
+
+        /* Quick Navigation Links */
+        .quick-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .nav-btn {
+            text-decoration: none;
+            color: var(--color-paper);
+            background: rgba(48, 37, 82, 0.6);
+            border: 1px solid rgba(116, 73, 104, 0.5);
+            padding: 8px 16px;
+            border-radius: 12px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .nav-btn:hover {
+            background: var(--color-border-plaque);
+            border-color: var(--color-gold);
+            color: var(--color-gold);
+            transform: translateY(-2px);
+        }
+
+        /* Main Content Card (Atelier Plaque Style) */
+        .content-plaque {
+            background: var(--color-paper);
+            color: var(--color-ink);
+            border: 3px solid var(--color-border-plaque);
+            border-radius: 28px;
+            padding: 44px;
+            box-shadow: var(--shadow-plaque);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative Inner Border */
+        .content-plaque::before {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            right: 8px;
+            bottom: 8px;
+            border: 1.5px dashed rgba(116, 73, 104, 0.25);
+            border-radius: 20px;
+            pointer-events: none;
+        }
+
+        .section-block {
+            margin-bottom: 36px;
+            position: relative;
+        }
+
+        .section-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--color-ink);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid rgba(116, 73, 104, 0.15);
+        }
+
+        .section-title i {
+            color: #744968;
+            background: #FFF3D8;
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            border: 1px solid rgba(116, 73, 104, 0.3);
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: var(--color-ink-muted);
+            margin-bottom: 14px;
+        }
+
+        p strong {
+            color: var(--color-ink);
+        }
+
+        /* Feature / Highlight Cards */
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .card-item {
+            background: var(--color-paper-alt);
+            border: 2px solid var(--color-border-plaque);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+            transition: transform 0.2s ease;
+        }
+
+        .card-item:hover {
+            transform: translateY(-3px);
+        }
+
+        .card-item h4 {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--color-ink);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card-item h4 i {
+            color: #744968;
+        }
+
+        .card-item p {
+            font-size: 0.92rem;
+            margin-bottom: 0;
+        }
+
+        /* Key-Value Highlight Badges */
+        .badge-list {
+            list-style: none;
+            margin: 16px 0;
+        }
+
+        .badge-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 0.96rem;
+            color: var(--color-ink-muted);
+        }
+
+        .badge-list li i {
+            color: #52D6B8;
+            background: #27223B;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        /* Contact Box */
+        .contact-box {
+            background: linear-gradient(135deg, var(--bg-night) 0%, var(--bg-plum) 100%);
+            color: var(--color-paper);
+            border: 2px solid var(--color-gold);
+            border-radius: 20px;
+            padding: 28px;
+            text-align: center;
+            margin-top: 40px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-box h3 {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--color-gold);
+            margin-bottom: 8px;
+        }
+
+        .contact-box p {
+            color: var(--color-paper);
+            opacity: 0.9;
+            margin-bottom: 18px;
+        }
+
+        .email-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--color-gold);
+            color: var(--color-ink);
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 15px rgba(255, 205, 103, 0.4);
+        }
+
+        .email-link:hover {
+            transform: scale(1.05);
+            background: #FFFFFF;
+            color: var(--bg-deepnight);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 45px;
+            color: var(--color-lavender);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        footer p {
+            color: var(--color-lavender);
+        }
+
+        /* Language visibility toggle helper */
+        .lang-vi {
+            display: none;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1.title {
+                font-size: 2.2rem;
+            }
+            .content-plaque {
+                padding: 26px 20px;
+                border-width: 2px;
+                border-radius: 20px;
+            }
+            .section-title {
+                font-size: 1.25rem;
+            }
+            .section-title i {
+                width: 36px;
+                height: 36px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Ambient Floating Light Particles -->
+    <div class="ambient-bg">
+        <div class="star-particle" style="top: 10%; left: 15%; width: 6px; height: 6px; animation-delay: 0s;"></div>
+        <div class="star-particle" style="top: 25%; left: 80%; width: 8px; height: 8px; animation-delay: 1.2s;"></div>
+        <div class="star-particle" style="top: 60%; left: 10%; width: 5px; height: 5px; animation-delay: 2.5s;"></div>
+        <div class="star-particle" style="top: 75%; left: 85%; width: 7px; height: 7px; animation-delay: 0.8s;"></div>
+    </div>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="brand-badge">
+                <i class="fa-solid fa-feather-pointed"></i> GUNGSA STUDIO
+            </div>
+            <h1 class="title">ARROWBOUND</h1>
+            <p class="subtitle lang-en">Official Privacy Policy & Data Commitment</p>
+            <p class="subtitle lang-vi">Chính Sách Bảo Mật Chính Thức & Cam Kết Dữ Liệu</p>
+
+            <div class="meta-bar">
+                <div class="meta-pill">
+                    <i class="fa-regular fa-calendar-check"></i>
+                    <span class="lang-en">Effective: July 31, 2026</span>
+                    <span class="lang-vi">Hiệu lực: 31 Tháng 7, 2026</span>
+                </div>
+                <div class="meta-pill">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span class="lang-en">100% Privacy Focused</span>
+                    <span class="lang-vi">Tối ưu Bảo mật 100%</span>
+                </div>
+
+                <!-- Language Switcher -->
+                <button class="lang-toggle" onclick="toggleLanguage()">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="lang-btn-text">Tiếng Việt</span>
+                </button>
+            </div>
+
+            <!-- Quick Nav -->
+            <div class="quick-nav">
+                <a href="#overview" class="nav-btn lang-en">Overview</a>
+                <a href="#overview" class="nav-btn lang-vi">Tổng quan</a>
+
+                <a href="#data-collected" class="nav-btn lang-en">Data Collected</a>
+                <a href="#data-collected" class="nav-btn lang-vi">Dữ liệu thu thập</a>
+
+                <a href="#leaderboards" class="nav-btn lang-en">World Ranking</a>
+                <a href="#leaderboards" class="nav-btn lang-vi">Bảng xếp hạng</a>
+
+                <a href="#security" class="nav-btn lang-en">Security</a>
+                <a href="#security" class="nav-btn lang-vi">Bảo mật</a>
+
+                <a href="#contact" class="nav-btn lang-en">Contact</a>
+                <a href="#contact" class="nav-btn lang-vi">Liên hệ</a>
+            </div>
+        </header>
+
+        <!-- Main Content Plaque -->
+        <main class="content-plaque">
+            
+            <!-- Section 1: Overview -->
+            <section id="overview" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span class="lang-en">1. Overview & Commitment</span>
+                    <span class="lang-vi">1. Tổng Quan & Cam Kết</span>
+                </h2>
+                
+                <p class="lang-en">
+                    Welcome to <strong>Arrowbound</strong>, a premium mobile puzzle game developed by <strong>GUNGSA STUDIO</strong>. We value your trust above all else and are committed to maintaining transparent data practices.
+                </p>
+                <p class="lang-vi">
+                    Chào mừng bạn đến với <strong>Arrowbound</strong>, ứng dụng giải đố cao cấp được phát triển bởi <strong>GUNGSA STUDIO</strong>. Chúng tôi tôn trọng quyền riêng tư của bạn và cam kết bảo vệ dữ liệu cá nhân một cách minh bạch nhất.
+                </p>
+
+                <div class="grid-cards">
+                    <div class="card-item">
+                        <h4><i class="fa-solid fa-user-shield"></i> <span class="lang-en">No Personal Ads</span><span class="lang-vi">Không Quảng Cáo Theo Dõi</span></h4>
+                        <p class="lang-en">Arrowbound does not sell your personal information or track your cross-app browsing habits.</p>
+                        <p class="lang-vi">Arrowbound không bán thông tin cá nhân hoặc theo dõi lịch sử duyệt web của bạn trên các ứng dụng khác.</p>
+                    </div>
+                    <div class="card-item">
+                        <h4><i class="fa-solid fa-gamepad"></i> <span class="lang-en">Play Offline Safe</span><span class="lang-vi">Chơi Offline An Toàn</span></h4>
+                        <p class="lang-en">All puzzle progress and preferences are saved locally on your device by default.</p>
+                        <p class="lang-vi">Tất cả tiến trình chơi và cài đặt được lưu an toàn trực tiếp trên thiết bị của bạn.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Data Collection -->
+            <section id="data-collected" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-database"></i>
+                    <span class="lang-en">2. Data We Collect & How We Use It</span>
+                    <span class="lang-vi">2. Dữ Liệu Thu Thập & Cách Sử Dụng</span>
+                </h2>
+
+                <p class="lang-en">We only process minimal technical data required to deliver seamless puzzle gameplay, rank achievements, and save settings:</p>
+                <p class="lang-vi">Chúng tôi chỉ xử lý dữ liệu tối thiểu cần thiết để đảm bảo trải nghiệm chơi game mượt mà, lưu tiến trình và bảng xếp hạng:</p>
+
+                <ul class="badge-list">
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <div>
+                            <strong class="lang-en">Local Preferences & Save State:</strong>
+                            <strong class="lang-vi">Cài đặt & Tiến trình Local:</strong>
+                            <span class="lang-en"> Level completion, stars earned, sound/SFX toggles, language choices, and color theme preferences stored in SharedPreferences.</span>
+                            <span class="lang-vi"> Cấp độ đã hoàn thành, số sao, cài đặt âm thanh/SFX, ngôn ngữ và giao diện lưu trong SharedPreferences.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <div>
+                            <strong class="lang-en">Public Display Name:</strong>
+                            <strong class="lang-vi">Tên Người Chơi Công Khai:</strong>
+                            <span class="lang-en"> Custom player name chosen by you for identity on the global leaderboards.</span>
+                            <span class="lang-vi"> Tên do bạn thiết lập để hiển thị trên bảng xếp hạng thế giới.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <div>
+                            <strong class="lang-en">Google Play Games Authentication (Optional):</strong>
+                            <strong class="lang-vi">Xác Thực Google Play Games (Tùy Chọn):</strong>
+                            <span class="lang-en"> If signed in, we receive a unique Player ID and display name to sync your total stars to the global leaderboard. We do not access your email address, contacts, or personal Google Account details.</span>
+                            <span class="lang-vi"> Nếu bạn đăng nhập, chúng tôi nhận ID Player và tên hiển thị để đồng bộ sao lên Bảng xếp hạng. Chúng tôi KHÔNG truy cập email, danh bạ hay thông tin cá nhân Google của bạn.</span>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Section 3: World Ranking & Third Parties -->
+            <section id="leaderboards" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span class="lang-en">3. World Ranking & Third-Party Services</span>
+                    <span class="lang-vi">3. Bảng Xếp Hạng & Dịch Vụ Bên Thứ Ba</span>
+                </h2>
+
+                <p class="lang-en">
+                    To deliver global leaderboards and cloud data sync, Arrowbound integrates trusted Google Cloud services:
+                </p>
+                <p class="lang-vi">
+                    Để cung cấp Bảng xếp hạng thế giới và đồng bộ tiến trình, Arrowbound sử dụng các dịch vụ uy tín từ Google:
+                </p>
+
+                <div class="grid-cards">
+                    <div class="card-item">
+                        <h4><i class="fa-brands fa-google-play"></i> Google Play Games Services</h4>
+                        <p class="lang-en">Provides authentication and official leaderboard submission for Android devices.</p>
+                        <p class="lang-vi">Cung cấp xác thực và gửi điểm số chính thức trên các thiết bị Android.</p>
+                    </div>
+                    <div class="card-item">
+                        <h4><i class="fa-solid fa-fire"></i> Google Firebase Firestore</h4>
+                        <p class="lang-en">Secure cloud database used to store high scores, star counts, and public player names.</p>
+                        <p class="lang-vi">Cơ sở dữ liệu đám mây bảo mật lưu trữ tổng sao và tên hiển thị công khai.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Data Security -->
+            <section id="security" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-lock"></i>
+                    <span class="lang-en">4. Data Security & Children's Privacy</span>
+                    <span class="lang-vi">4. Bảo Mật Dữ Liệu & Quyền Trẻ Em</span>
+                </h2>
+
+                <p class="lang-en">
+                    <strong>Data Protection:</strong> All cloud communication between Arrowbound and Firebase/Google Play Games uses encrypted HTTPS/TLS protocols. 
+                </p>
+                <p class="lang-vi">
+                    <strong>Bảo vệ dữ liệu:</strong> Mọi truyền tải dữ liệu giữa Arrowbound và Firebase/Google Play Games đều được mã hóa bằng giao thức HTTPS/TLS an toàn.
+                </p>
+
+                <p class="lang-en">
+                    <strong>Children's Privacy:</strong> Arrowbound is a family-friendly puzzle game suitable for players of all ages. We do not knowingly collect personal identifiable information from children under 13.
+                </p>
+                <p class="lang-vi">
+                    <strong>Quyền trẻ em:</strong> Arrowbound là trò chơi giải đố lành mạnh phù hợp với mọi lứa tuổi. Chúng tôi không thu thập thông tin nhận dạng cá nhân từ trẻ em dưới 13 tuổi.
+                </p>
+            </section>
+
+            <!-- Section 5: User Rights & Contact -->
+            <section id="contact" class="section-block">
+                <div class="contact-box">
+                    <h3 class="lang-en">Have Questions or Want to Delete Data?</h3>
+                    <h3 class="lang-vi">Bạn Có Thắc Mắc Hoặc Muốn Xóa Dữ Liệu?</h3>
+
+                    <p class="lang-en">You have the right to request deletion of your leaderboard entries or account data at any time. Contact GUNGSA STUDIO support team below.</p>
+                    <p class="lang-vi">Bạn có quyền yêu cầu xóa điểm xếp hạng hoặc dữ liệu tài khoản bất kỳ lúc nào. Hãy liên hệ với đội ngũ GUNGSA STUDIO qua email dưới đây.</p>
+
+                    <a href="mailto:bookingforjob.dev@gmail.com" class="email-link">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>bookingforjob.dev@gmail.com</span>
+                    </a>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 GUNGSA STUDIO. All rights reserved. Arrowbound Puzzle Game.</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript for Language Toggle -->
+    <script>
+        let currentLang = 'en';
+
+        function toggleLanguage() {
+            const enElements = document.querySelectorAll('.lang-en');
+            const viElements = document.querySelectorAll('.lang-vi');
+            const btnText = document.getElementById('lang-btn-text');
+
+            if (currentLang === 'en') {
+                enElements.forEach(el => el.style.display = 'none');
+                viElements.forEach(el => el.style.display = 'inline-block');
+                btnText.textContent = 'English';
+                currentLang = 'vi';
+            } else {
+                viElements.forEach(el => el.style.display = 'none');
+                enElements.forEach(el => el.style.display = 'inline-block');
+                btnText.textContent = 'Tiếng Việt';
+                currentLang = 'en';
+            }
+        }
+    </script>
+</body>
+</html>
