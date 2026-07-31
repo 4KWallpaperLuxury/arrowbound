@@ -56,6 +56,7 @@
             line-height: 1.6;
             min-height: 100vh;
             padding-bottom: 60px;
+            overflow-x: hidden;
         }
 
         /* Ambient Stars Background Animation */
@@ -86,10 +87,12 @@
         /* Container Layout */
         .container {
             max-width: 900px;
+            width: 100%;
             margin: 0 auto;
             padding: 0 24px;
             position: relative;
             z-index: 1;
+            box-sizing: border-box;
         }
 
         /* Header Styling */
@@ -230,6 +233,8 @@
             box-shadow: var(--shadow-plaque);
             position: relative;
             overflow: hidden;
+            box-sizing: border-box;
+            max-width: 100%;
         }
 
         /* Decorative Inner Border */
@@ -279,6 +284,7 @@
             font-size: 1.1rem;
             border: 1px solid rgba(116, 73, 104, 0.3);
             box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+            flex-shrink: 0;
         }
 
         p {
@@ -286,6 +292,7 @@
             line-height: 1.7;
             color: var(--color-ink-muted);
             margin-bottom: 14px;
+            word-wrap: break-word;
         }
 
         p strong {
@@ -295,7 +302,7 @@
         /* Feature / Highlight Cards */
         .grid-cards {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
             gap: 16px;
             margin: 20px 0;
         }
@@ -307,6 +314,7 @@
             padding: 20px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.04);
             transition: transform 0.2s ease;
+            box-sizing: border-box;
         }
 
         .card-item:hover {
@@ -326,6 +334,7 @@
 
         .card-item h4 i {
             color: #744968;
+            flex-shrink: 0;
         }
 
         .card-item p {
@@ -372,6 +381,9 @@
             text-align: center;
             margin-top: 40px;
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            max-width: 100%;
+            box-sizing: border-box;
+            overflow: hidden;
         }
 
         .contact-box h3 {
@@ -391,21 +403,31 @@
         .email-link {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 10px;
             background: var(--color-gold);
             color: var(--color-ink);
             text-decoration: none;
-            padding: 12px 28px;
+            padding: 12px 24px;
             border-radius: 30px;
             font-family: var(--font-heading);
             font-weight: 800;
             font-size: 1rem;
+            max-width: 100%;
+            box-sizing: border-box;
             transition: all 0.2s ease;
             box-shadow: 0 4px 15px rgba(255, 205, 103, 0.4);
+            word-break: break-all;
+            overflow-wrap: anywhere;
+        }
+
+        .email-link span {
+            word-break: break-all;
+            overflow-wrap: anywhere;
         }
 
         .email-link:hover {
-            transform: scale(1.05);
+            transform: scale(1.04);
             background: #FFFFFF;
             color: var(--bg-deepnight);
         }
@@ -430,21 +452,84 @@
 
         /* Responsive Design */
         @media (max-width: 768px) {
+            .container {
+                padding: 0 14px;
+            }
+            header {
+                padding: 30px 0 20px;
+            }
             h1.title {
                 font-size: 2.2rem;
             }
+            .subtitle {
+                font-size: 0.95rem;
+            }
             .content-plaque {
-                padding: 26px 20px;
+                padding: 24px 16px;
                 border-width: 2px;
                 border-radius: 20px;
             }
+            .content-plaque::before {
+                top: 5px;
+                left: 5px;
+                right: 5px;
+                bottom: 5px;
+                border-radius: 15px;
+            }
             .section-title {
-                font-size: 1.25rem;
+                font-size: 1.2rem;
             }
             .section-title i {
-                width: 36px;
-                height: 36px;
-                font-size: 0.95rem;
+                width: 34px;
+                height: 34px;
+                font-size: 0.9rem;
+            }
+            .contact-box {
+                padding: 20px 12px;
+                border-radius: 16px;
+            }
+            .email-link {
+                padding: 10px 14px;
+                font-size: 0.85rem;
+                gap: 8px;
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 10px;
+            }
+            h1.title {
+                font-size: 1.8rem;
+            }
+            .brand-badge {
+                font-size: 0.75rem;
+                padding: 6px 14px;
+            }
+            .meta-bar {
+                gap: 8px;
+            }
+            .meta-pill {
+                font-size: 0.78rem;
+                padding: 4px 12px;
+            }
+            .lang-toggle {
+                padding: 6px 14px;
+                font-size: 0.8rem;
+            }
+            .quick-nav {
+                gap: 6px;
+            }
+            .nav-btn {
+                padding: 6px 10px;
+                font-size: 0.78rem;
+            }
+            .content-plaque {
+                padding: 18px 12px;
+            }
+            .email-link span {
+                font-size: 0.82rem;
             }
         }
     </style>
