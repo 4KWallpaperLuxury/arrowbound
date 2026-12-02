@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Arrowbound | GUNGSA STUDIO</title>
-    <meta name="description" content="Privacy Policy for Arrowbound mobile puzzle game by GUNGSA STUDIO. Learn how we handle your data, Google Play Games integration, and ranking privacy.">
-    <meta name="keywords" content="Arrowbound, Privacy Policy, Gungsa Studio, Mobile Game, Puzzle, Google Play Games">
-    
+    <meta name="description" content="Privacy Policy for Arrowbound mobile puzzle game by GUNGSA STUDIO. Learn how we handle your data, advertising partners, Firebase authentication, and world ranking privacy.">
+    <meta name="keywords" content="Arrowbound, Privacy Policy, Gungsa Studio, Mobile Game, Puzzle, AdMob, Firebase, Google Play Games">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +30,7 @@
             --color-border-plaque: #744968;
             --color-mint: #52D6B8;
             --color-coral: #FF6F91;
-            
+
             --font-heading: 'Outfit', sans-serif;
             --font-body: 'Plus Jakarta Sans', sans-serif;
 
@@ -46,7 +46,7 @@
 
         body {
             background-color: var(--bg-deepnight);
-            background-image: 
+            background-image:
                 radial-gradient(circle at 15% 15%, rgba(169, 145, 255, 0.15) 0%, transparent 40%),
                 radial-gradient(circle at 85% 85%, rgba(255, 205, 103, 0.12) 0%, transparent 45%),
                 radial-gradient(circle at 50% 50%, rgba(48, 37, 82, 0.5) 0%, transparent 70%);
@@ -59,7 +59,6 @@
             overflow-x: hidden;
         }
 
-        /* Ambient Stars Background Animation */
         .ambient-bg {
             position: fixed;
             top: 0;
@@ -84,7 +83,6 @@
             50% { transform: scale(1.6); opacity: 0.7; box-shadow: 0 0 10px var(--color-gold); }
         }
 
-        /* Container Layout */
         .container {
             max-width: 900px;
             width: 100%;
@@ -95,7 +93,6 @@
             box-sizing: border-box;
         }
 
-        /* Header Styling */
         header {
             padding: 50px 0 30px;
             text-align: center;
@@ -169,10 +166,9 @@
             color: var(--color-gold);
         }
 
-        /* Language Toggle Button */
         .lang-toggle {
             cursor: pointer;
-            background: linear-gradient(135deg, var(--color-plum) 0%, var(--bg-night) 100%);
+            background: linear-gradient(135deg, var(--bg-plum) 0%, var(--bg-night) 100%);
             border: 2px solid var(--color-gold);
             color: var(--color-gold);
             padding: 8px 20px;
@@ -195,7 +191,6 @@
             box-shadow: 0 0 30px rgba(255, 205, 103, 0.6);
         }
 
-        /* Quick Navigation Links */
         .quick-nav {
             display: flex;
             justify-content: center;
@@ -223,7 +218,6 @@
             transform: translateY(-2px);
         }
 
-        /* Main Content Card (Atelier Plaque Style) */
         .content-plaque {
             background: var(--color-paper);
             color: var(--color-ink);
@@ -237,7 +231,6 @@
             max-width: 100%;
         }
 
-        /* Decorative Inner Border */
         .content-plaque::before {
             content: '';
             position: absolute;
@@ -299,7 +292,17 @@
             color: var(--color-ink);
         }
 
-        /* Feature / Highlight Cards */
+        a.policy-link {
+            color: #744968;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        a.policy-link:hover {
+            color: var(--color-ink);
+        }
+
         .grid-cards {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -323,7 +326,7 @@
 
         .card-item h4 {
             font-family: var(--font-heading);
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             font-weight: 700;
             color: var(--color-ink);
             margin-bottom: 8px;
@@ -339,10 +342,13 @@
 
         .card-item p {
             font-size: 0.92rem;
+            margin-bottom: 8px;
+        }
+
+        .card-item p:last-child {
             margin-bottom: 0;
         }
 
-        /* Key-Value Highlight Badges */
         .badge-list {
             list-style: none;
             margin: 16px 0;
@@ -371,7 +377,6 @@
             flex-shrink: 0;
         }
 
-        /* Contact Box */
         .contact-box {
             background: linear-gradient(135deg, var(--bg-night) 0%, var(--bg-plum) 100%);
             color: var(--color-paper);
@@ -421,18 +426,12 @@
             overflow-wrap: anywhere;
         }
 
-        .email-link span {
-            word-break: break-all;
-            overflow-wrap: anywhere;
-        }
-
         .email-link:hover {
             transform: scale(1.04);
             background: #FFFFFF;
             color: var(--bg-deepnight);
         }
 
-        /* Footer */
         footer {
             text-align: center;
             margin-top: 45px;
@@ -445,98 +444,46 @@
             color: var(--color-lavender);
         }
 
-        /* Language visibility toggle helper */
         .lang-vi {
             display: none;
         }
 
-        /* Responsive Design */
         @media (max-width: 768px) {
-            .container {
-                padding: 0 14px;
-            }
-            header {
-                padding: 30px 0 20px;
-            }
-            h1.title {
-                font-size: 2.2rem;
-            }
-            .subtitle {
-                font-size: 0.95rem;
-            }
+            .container { padding: 0 14px; }
+            header { padding: 30px 0 20px; }
+            h1.title { font-size: 2.2rem; }
+            .subtitle { font-size: 0.95rem; }
             .content-plaque {
                 padding: 24px 16px;
                 border-width: 2px;
                 border-radius: 20px;
             }
             .content-plaque::before {
-                top: 5px;
-                left: 5px;
-                right: 5px;
-                bottom: 5px;
+                top: 5px; left: 5px; right: 5px; bottom: 5px;
                 border-radius: 15px;
             }
-            .section-title {
-                font-size: 1.2rem;
-            }
-            .section-title i {
-                width: 34px;
-                height: 34px;
-                font-size: 0.9rem;
-            }
-            .contact-box {
-                padding: 20px 12px;
-                border-radius: 16px;
-            }
-            .email-link {
-                padding: 10px 14px;
-                font-size: 0.85rem;
-                gap: 8px;
-                width: 100%;
-            }
+            .section-title { font-size: 1.2rem; }
+            .section-title i { width: 34px; height: 34px; font-size: 0.9rem; }
+            .contact-box { padding: 20px 12px; border-radius: 16px; }
+            .email-link { padding: 10px 14px; font-size: 0.85rem; gap: 8px; width: 100%; }
         }
 
         @media (max-width: 480px) {
-            .container {
-                padding: 0 10px;
-            }
-            h1.title {
-                font-size: 1.8rem;
-            }
-            .brand-badge {
-                font-size: 0.75rem;
-                padding: 6px 14px;
-            }
-            .meta-bar {
-                gap: 8px;
-            }
-            .meta-pill {
-                font-size: 0.78rem;
-                padding: 4px 12px;
-            }
-            .lang-toggle {
-                padding: 6px 14px;
-                font-size: 0.8rem;
-            }
-            .quick-nav {
-                gap: 6px;
-            }
-            .nav-btn {
-                padding: 6px 10px;
-                font-size: 0.78rem;
-            }
-            .content-plaque {
-                padding: 18px 12px;
-            }
-            .email-link span {
-                font-size: 0.82rem;
-            }
+            .container { padding: 0 10px; }
+            h1.title { font-size: 1.8rem; }
+            .brand-badge { font-size: 0.75rem; padding: 6px 14px; }
+            .meta-bar { gap: 8px; }
+            .meta-pill { font-size: 0.78rem; padding: 4px 12px; }
+            .lang-toggle { padding: 6px 14px; font-size: 0.8rem; }
+            .quick-nav { gap: 6px; }
+            .nav-btn { padding: 6px 10px; font-size: 0.78rem; }
+            .content-plaque { padding: 18px 12px; }
+            .email-link span { font-size: 0.82rem; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Ambient Floating Light Particles -->
     <div class="ambient-bg">
         <div class="star-particle" style="top: 10%; left: 15%; width: 6px; height: 6px; animation-delay: 0s;"></div>
         <div class="star-particle" style="top: 25%; left: 80%; width: 8px; height: 8px; animation-delay: 1.2s;"></div>
@@ -545,35 +492,32 @@
     </div>
 
     <div class="container">
-        <!-- Header -->
         <header>
             <div class="brand-badge">
                 <i class="fa-solid fa-feather-pointed"></i> GUNGSA STUDIO
             </div>
             <h1 class="title">ARROWBOUND</h1>
-            <p class="subtitle lang-en">Official Privacy Policy & Data Commitment</p>
-            <p class="subtitle lang-vi">Chính Sách Bảo Mật Chính Thức & Cam Kết Dữ Liệu</p>
+            <p class="subtitle lang-en">Official Privacy Policy &amp; Data Commitment</p>
+            <p class="subtitle lang-vi">Chính Sách Bảo Mật Chính Thức &amp; Cam Kết Dữ Liệu</p>
 
             <div class="meta-bar">
                 <div class="meta-pill">
                     <i class="fa-regular fa-calendar-check"></i>
-                    <span class="lang-en">Effective: July 31, 2026</span>
-                    <span class="lang-vi">Hiệu lực: 31 Tháng 7, 2026</span>
+                    <span class="lang-en">Last Updated: December 3, 2026</span>
+                    <span class="lang-vi">Cập nhật lần cuối: 03 Tháng 12, 2026</span>
                 </div>
                 <div class="meta-pill">
                     <i class="fa-solid fa-shield-halved"></i>
-                    <span class="lang-en">100% Privacy Focused</span>
-                    <span class="lang-vi">Tối ưu Bảo mật 100%</span>
+                    <span class="lang-en">Transparent &amp; GDPR Compliant</span>
+                    <span class="lang-vi">Minh bạch &amp; Tuân thủ GDPR</span>
                 </div>
 
-                <!-- Language Switcher -->
                 <button class="lang-toggle" onclick="toggleLanguage()">
                     <i class="fa-solid fa-globe"></i>
                     <span id="lang-btn-text">Tiếng Việt</span>
                 </button>
             </div>
 
-            <!-- Quick Nav -->
             <div class="quick-nav">
                 <a href="#overview" class="nav-btn lang-en">Overview</a>
                 <a href="#overview" class="nav-btn lang-vi">Tổng quan</a>
@@ -581,45 +525,47 @@
                 <a href="#data-collected" class="nav-btn lang-en">Data Collected</a>
                 <a href="#data-collected" class="nav-btn lang-vi">Dữ liệu thu thập</a>
 
-                <a href="#leaderboards" class="nav-btn lang-en">World Ranking</a>
+                <a href="#advertising" class="nav-btn lang-en">Advertising</a>
+                <a href="#advertising" class="nav-btn lang-vi">Quảng cáo</a>
+
+                <a href="#leaderboards" class="nav-btn lang-en">Cloud &amp; Ranking</a>
                 <a href="#leaderboards" class="nav-btn lang-vi">Bảng xếp hạng</a>
 
-                <a href="#security" class="nav-btn lang-en">Security</a>
-                <a href="#security" class="nav-btn lang-vi">Bảo mật</a>
+                <a href="#security" class="nav-btn lang-en">Security &amp; Rights</a>
+                <a href="#security" class="nav-btn lang-vi">Bảo mật &amp; Quyền</a>
 
-                <a href="#contact" class="nav-btn lang-en">Contact</a>
-                <a href="#contact" class="nav-btn lang-vi">Liên hệ</a>
+                <a href="#contact" class="nav-btn lang-en">Delete Data</a>
+                <a href="#contact" class="nav-btn lang-vi">Xóa dữ liệu</a>
             </div>
         </header>
 
-        <!-- Main Content Plaque -->
         <main class="content-plaque">
-            
+
             <!-- Section 1: Overview -->
             <section id="overview" class="section-block">
                 <h2 class="section-title">
                     <i class="fa-solid fa-circle-info"></i>
-                    <span class="lang-en">1. Overview & Commitment</span>
-                    <span class="lang-vi">1. Tổng Quan & Cam Kết</span>
+                    <span class="lang-en">1. Overview &amp; Commitment</span>
+                    <span class="lang-vi">1. Tổng Quan &amp; Cam Kết</span>
                 </h2>
-                
+
                 <p class="lang-en">
-                    Welcome to <strong>Arrowbound</strong>, a premium mobile puzzle game developed by <strong>GUNGSA STUDIO</strong>. We value your trust above all else and are committed to maintaining transparent data practices.
+                    Welcome to <strong>Arrowbound</strong> (package <code>com.gungsastudio.arrows</code>), a free-to-play mobile puzzle game developed by <strong>GUNGSA STUDIO</strong>. We value your privacy and are committed to clearly explaining what data is processed when you play, sign in, view world rankings, or interact with in-game advertisements.
                 </p>
                 <p class="lang-vi">
-                    Chào mừng bạn đến với <strong>Arrowbound</strong>, ứng dụng giải đố cao cấp được phát triển bởi <strong>GUNGSA STUDIO</strong>. Chúng tôi tôn trọng quyền riêng tư của bạn và cam kết bảo vệ dữ liệu cá nhân một cách minh bạch nhất.
+                    Chào mừng bạn đến với <strong>Arrowbound</strong> (gói ứng dụng <code>com.gungsastudio.arrows</code>), trò chơi giải đố miễn phí trên di động do <strong>GUNGSA STUDIO</strong> phát triển. Chúng tôi tôn trọng quyền riêng tư của bạn và cam kết giải thích minh bạch mọi dữ liệu được xử lý khi bạn chơi game, đăng nhập, xem bảng xếp hạng hoặc xem quảng cáo trong ứng dụng.
                 </p>
 
                 <div class="grid-cards">
                     <div class="card-item">
-                        <h4><i class="fa-solid fa-user-shield"></i> <span class="lang-en">No Personal Ads</span><span class="lang-vi">Không Quảng Cáo Theo Dõi</span></h4>
-                        <p class="lang-en">Arrowbound does not sell your personal information or track your cross-app browsing habits.</p>
-                        <p class="lang-vi">Arrowbound không bán thông tin cá nhân hoặc theo dõi lịch sử duyệt web của bạn trên các ứng dụng khác.</p>
+                        <h4><i class="fa-solid fa-sliders"></i> <span class="lang-en">Ad Privacy Control</span><span class="lang-vi">Kiểm Soát Quyền Quảng Cáo</span></h4>
+                        <p class="lang-en">Arrowbound is ad-supported so all 100 puzzles remain free. Players in applicable regions can manage ad consent anytime in Settings &rarr; Ad Privacy Options.</p>
+                        <p class="lang-vi">Arrowbound hoạt động miễn phí nhờ quảng cáo. Người chơi tại các khu vực áp dụng (EEA/UK/Thụy Sĩ) có thể điều chỉnh quyền đồng ý quảng cáo bất kỳ lúc nào trong Cài đặt &rarr; Quyền riêng tư quảng cáo.</p>
                     </div>
                     <div class="card-item">
-                        <h4><i class="fa-solid fa-gamepad"></i> <span class="lang-en">Play Offline Safe</span><span class="lang-vi">Chơi Offline An Toàn</span></h4>
-                        <p class="lang-en">All puzzle progress and preferences are saved locally on your device by default.</p>
-                        <p class="lang-vi">Tất cả tiến trình chơi và cài đặt được lưu an toàn trực tiếp trên thiết bị của bạn.</p>
+                        <h4><i class="fa-solid fa-cloud-arrow-up"></i> <span class="lang-en">Local Save &amp; Online Sync</span><span class="lang-vi">Lưu Cục Bộ &amp; Đồng Bộ Online</span></h4>
+                        <p class="lang-en">Puzzle progress and preferences are saved locally on your device, while an active internet connection is required for live leaderboards, authentication, and ad delivery.</p>
+                        <p class="lang-vi">Tiến trình chơi và cài đặt được lưu trên thiết bị, đồng thời trò chơi yêu cầu kết nối Internet để đồng bộ bảng xếp hạng thế giới, xác thực tài khoản và tải quảng cáo.</p>
                     </div>
                 </div>
             </section>
@@ -628,106 +574,190 @@
             <section id="data-collected" class="section-block">
                 <h2 class="section-title">
                     <i class="fa-solid fa-database"></i>
-                    <span class="lang-en">2. Data We Collect & How We Use It</span>
-                    <span class="lang-vi">2. Dữ Liệu Thu Thập & Cách Sử Dụng</span>
+                    <span class="lang-en">2. Data We Collect &amp; How We Use It</span>
+                    <span class="lang-vi">2. Dữ Liệu Thu Thập &amp; Cách Sử Dụng</span>
                 </h2>
 
-                <p class="lang-en">We only process minimal technical data required to deliver seamless puzzle gameplay, rank achievements, and save settings:</p>
-                <p class="lang-vi">Chúng tôi chỉ xử lý dữ liệu tối thiểu cần thiết để đảm bảo trải nghiệm chơi game mượt mà, lưu tiến trình và bảng xếp hạng:</p>
+                <p class="lang-en">Arrowbound and its integrated third-party SDKs may process the following categories of data strictly to operate the game, synchronize scores, and serve advertisements:</p>
+                <p class="lang-vi">Arrowbound và các SDK bên thứ ba tích hợp trong ứng dụng có thể xử lý các nhóm dữ liệu sau để vận hành trò chơi, đồng bộ điểm số và hiển thị quảng cáo:</p>
 
                 <ul class="badge-list">
                     <li>
                         <i class="fa-solid fa-check"></i>
                         <div>
-                            <strong class="lang-en">Local Preferences & Save State:</strong>
-                            <strong class="lang-vi">Cài đặt & Tiến trình Local:</strong>
-                            <span class="lang-en"> Level completion, stars earned, sound/SFX toggles, language choices, and color theme preferences stored in SharedPreferences.</span>
-                            <span class="lang-vi"> Cấp độ đã hoàn thành, số sao, cài đặt âm thanh/SFX, ngôn ngữ và giao diện lưu trong SharedPreferences.</span>
+                            <strong class="lang-en">Local Preferences &amp; Game Progress:</strong>
+                            <strong class="lang-vi">Cài đặt &amp; Tiến trình Cục bộ:</strong>
+                            <span class="lang-en"> Completed levels, star ratings, hint tickets, audio/haptics settings, language selection, and unlocked color palettes stored locally in Android SharedPreferences.</span>
+                            <span class="lang-vi"> Các màn đã hoàn thành, số sao, vé gợi ý, cài đặt âm thanh/rung, ngôn ngữ và bộ màu đã mở khóa được lưu cục bộ trong SharedPreferences.</span>
                         </div>
                     </li>
                     <li>
                         <i class="fa-solid fa-check"></i>
                         <div>
-                            <strong class="lang-en">Public Display Name:</strong>
-                            <strong class="lang-vi">Tên Người Chơi Công Khai:</strong>
-                            <span class="lang-en"> Custom player name chosen by you for identity on the global leaderboards.</span>
-                            <span class="lang-vi"> Tên do bạn thiết lập để hiển thị trên bảng xếp hạng thế giới.</span>
+                            <strong class="lang-en">Account Authentication (Google Sign-In &amp; Guest Mode):</strong>
+                            <strong class="lang-vi">Xác Thực Tài Khoản (Google &amp; Chế Độ Khách):</strong>
+                            <span class="lang-en"> When you sign in with Google or continue as a Guest via Firebase Authentication, a unique Firebase User ID (UID) is generated to associate your leaderboard entries. If you sign in with Google, your Google display name may be used to prefill your public player name. We do not collect or store your contacts, messages, or personal files.</span>
+                            <span class="lang-vi"> Khi bạn đăng nhập Google hoặc chơi với tư cách Khách qua Firebase Authentication, hệ thống tạo một mã định danh người dùng (Firebase UID) để gắn điểm bảng xếp hạng của bạn. Nếu đăng nhập Google, tên hiển thị Google có thể được dùng làm tên người chơi mặc định. Chúng tôi KHÔNG truy cập danh bạ, tin nhắn hay tệp cá nhân của bạn.</span>
                         </div>
                     </li>
                     <li>
                         <i class="fa-solid fa-check"></i>
                         <div>
-                            <strong class="lang-en">Google Play Games Authentication (Optional):</strong>
-                            <strong class="lang-vi">Xác Thực Google Play Games (Tùy Chọn):</strong>
-                            <span class="lang-en"> If signed in, we receive a unique Player ID and display name to sync your total stars to the global leaderboard. We do not access your email address, contacts, or personal Google Account details.</span>
-                            <span class="lang-vi"> Nếu bạn đăng nhập, chúng tôi nhận ID Player và tên hiển thị để đồng bộ sao lên Bảng xếp hạng. Chúng tôi KHÔNG truy cập email, danh bạ hay thông tin cá nhân Google của bạn.</span>
+                            <strong class="lang-en">Public Leaderboard Data:</strong>
+                            <strong class="lang-vi">Dữ Liệu Bảng Xếp Hạng Công Khai:</strong>
+                            <span class="lang-en"> Your chosen public player name, level ID, total stars earned, move count, completion time, and submission timestamp stored in Cloud Firestore.</span>
+                            <span class="lang-vi"> Tên người chơi công khai do bạn chọn, mã màn chơi, tổng số sao, số bước đi, thời gian hoàn thành và mốc thời gian cập nhật được lưu trên Cloud Firestore.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <div>
+                            <strong class="lang-en">Advertising &amp; Device Identifiers (Android Advertising ID):</strong>
+                            <strong class="lang-vi">Định Danh Quảng Cáo &amp; Thiết Bị (Advertising ID):</strong>
+                            <span class="lang-en"> Our advertising partners may collect your Android Advertising ID (<code>AD_ID</code>), IP address, approximate location (derived from IP), device model, OS version, language, and ad interaction metrics (impressions, clicks, rewarded completions) to deliver ads, measure performance, cap frequency, prevent fraud, and—where consented—show personalized ads.</span>
+                            <span class="lang-vi"> Các đối tác quảng cáo của chúng tôi có thể thu thập mã quảng cáo Android (<code>AD_ID</code>), địa chỉ IP, vị trí ước lượng từ IP, dòng máy, phiên bản hệ điều hành, ngôn ngữ và dữ liệu tương tác quảng cáo (lượt hiển thị, lượt nhấp, hoàn thành video thưởng) nhằm phân phát quảng cáo, đo lường hiệu quả, chống gian lận và hiển thị quảng cáo phù hợp (khi có sự đồng ý của bạn).</span>
                         </div>
                     </li>
                 </ul>
             </section>
 
-            <!-- Section 3: World Ranking & Third Parties -->
-            <section id="leaderboards" class="section-block">
+            <!-- Section 3: Advertising & Mediation -->
+            <section id="advertising" class="section-block">
                 <h2 class="section-title">
-                    <i class="fa-solid fa-trophy"></i>
-                    <span class="lang-en">3. World Ranking & Third-Party Services</span>
-                    <span class="lang-vi">3. Bảng Xếp Hạng & Dịch Vụ Bên Thứ Ba</span>
+                    <i class="fa-solid fa-rectangle-ad"></i>
+                    <span class="lang-en">3. Advertising, Mediation Partners &amp; Consent (GDPR / UMP)</span>
+                    <span class="lang-vi">3. Quảng Cáo, Đối Tác Trung Gian &amp; Quyền Đồng Ý (GDPR / UMP)</span>
                 </h2>
 
                 <p class="lang-en">
-                    To deliver global leaderboards and cloud data sync, Arrowbound integrates trusted Google Cloud services:
+                    Arrowbound displays App Open, Banner, Native, Interstitial, and optional Rewarded Video ads mediated through <strong>Google AdMob</strong> and the following third-party advertising networks. Each partner processes data under its own privacy policy:
                 </p>
                 <p class="lang-vi">
-                    Để cung cấp Bảng xếp hạng thế giới và đồng bộ tiến trình, Arrowbound sử dụng các dịch vụ uy tín từ Google:
+                    Arrowbound hiển thị quảng cáo Mở ứng dụng (App Open), Biểu ngữ (Banner), Tự nhiên (Native), Xen kẽ (Interstitial) và Video có thưởng tùy chọn (Rewarded) thông qua <strong>Google AdMob</strong> cùng các mạng quảng cáo trung gian sau. Mỗi đối tác xử lý dữ liệu theo chính sách bảo mật riêng của họ:
                 </p>
 
                 <div class="grid-cards">
                     <div class="card-item">
-                        <h4><i class="fa-brands fa-google-play"></i> Google Play Games Services</h4>
-                        <p class="lang-en">Provides authentication and official leaderboard submission for Android devices.</p>
-                        <p class="lang-vi">Cung cấp xác thực và gửi điểm số chính thức trên các thiết bị Android.</p>
+                        <h4><i class="fa-brands fa-google"></i> Google AdMob &amp; UMP</h4>
+                        <p class="lang-en">Primary ad mediation and Google User Messaging Platform (UMP) for GDPR/regional consent management.</p>
+                        <p class="lang-vi">Nền tảng trung gian quảng cáo chính và công cụ quản lý đồng ý GDPR (Google UMP).</p>
+                        <p><a class="policy-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></p>
                     </div>
                     <div class="card-item">
-                        <h4><i class="fa-solid fa-fire"></i> Google Firebase Firestore</h4>
-                        <p class="lang-en">Secure cloud database used to store high scores, star counts, and public player names.</p>
-                        <p class="lang-vi">Cơ sở dữ liệu đám mây bảo mật lưu trữ tổng sao và tên hiển thị công khai.</p>
+                        <h4><i class="fa-solid fa-bullhorn"></i> Liftoff Monetize (Vungle)</h4>
+                        <p class="lang-en">AdMob mediation partner providing mobile in-app advertising.</p>
+                        <p class="lang-vi">Đối tác trung gian AdMob cung cấp quảng cáo trong ứng dụng di động.</p>
+                        <p><a class="policy-link" href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener">Liftoff Privacy Policy</a></p>
+                    </div>
+                    <div class="card-item">
+                        <h4><i class="fa-solid fa-cube"></i> Unity Ads</h4>
+                        <p class="lang-en">AdMob mediation partner serving rewarded and interstitial game ads.</p>
+                        <p class="lang-vi">Đối tác trung gian AdMob phân phát quảng cáo trò chơi dạng xen kẽ và có thưởng.</p>
+                        <p><a class="policy-link" href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a></p>
+                    </div>
+                    <div class="card-item">
+                        <h4><i class="fa-solid fa-layer-group"></i> InMobi</h4>
+                        <p class="lang-en">AdMob mediation partner providing mobile display and video ads.</p>
+                        <p class="lang-vi">Đối tác trung gian AdMob phân phát quảng cáo hiển thị và video di động.</p>
+                        <p><a class="policy-link" href="https://www.inmobi.com/privacy-policy" target="_blank" rel="noopener">InMobi Privacy Policy</a></p>
+                    </div>
+                    <div class="card-item">
+                        <h4><i class="fa-solid fa-globe"></i> Yandex Ads</h4>
+                        <p class="lang-en">AdMob mediation partner providing native, banner, and fullscreen ads.</p>
+                        <p class="lang-vi">Đối tác trung gian AdMob phân phát quảng cáo tự nhiên, biểu ngữ và toàn màn hình.</p>
+                        <p><a class="policy-link" href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener">Yandex Privacy Policy</a></p>
+                    </div>
+                </div>
+
+                <p class="lang-en">
+                    <strong>Managing Your Ad Choices:</strong> You can update or withdraw your consent at any time in-app via <strong>Settings &rarr; Ad Privacy Options</strong> (where required by law such as EEA, UK, and Switzerland), or reset/delete your Advertising ID in your Android device settings (<em>Settings &rarr; Google &rarr; Ads</em>).
+                </p>
+                <p class="lang-vi">
+                    <strong>Quản lý tùy chọn quảng cáo:</strong> Bạn có thể thay đổi hoặc rút lại sự đồng ý bất kỳ lúc nào ngay trong ứng dụng tại <strong>Cài đặt &rarr; Quyền riêng tư quảng cáo</strong> (tại các khu vực có quy định như EEA, Anh, Thụy Sĩ), hoặc đặt lại/xóa mã quảng cáo trong cài đặt Android (<em>Cài đặt &rarr; Google &rarr; Quảng cáo</em>).
+                </p>
+            </section>
+
+            <!-- Section 4: World Ranking & Cloud Services -->
+            <section id="leaderboards" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span class="lang-en">4. World Ranking &amp; Cloud Services</span>
+                    <span class="lang-vi">4. Bảng Xếp Hạng &amp; Dịch Vụ Đám Mây</span>
+                </h2>
+
+                <p class="lang-en">
+                    To provide authentication, global star rankings, and reliable score syncing, Arrowbound integrates Google Cloud and Firebase services:
+                </p>
+                <p class="lang-vi">
+                    Để cung cấp xác thực người chơi, bảng xếp hạng sao thế giới và đồng bộ điểm số ổn định, Arrowbound sử dụng các dịch vụ đám mây của Google &amp; Firebase:
+                </p>
+
+                <div class="grid-cards">
+                    <div class="card-item">
+                        <h4><i class="fa-solid fa-key"></i> Firebase Authentication</h4>
+                        <p class="lang-en">Manages optional Google Sign-In and Anonymous Guest sessions securely via Google Credential Manager.</p>
+                        <p class="lang-vi">Quản lý đăng nhập Google tùy chọn và phiên chơi Khách ẩn danh an toàn qua Google Credential Manager.</p>
+                    </div>
+                    <div class="card-item">
+                        <h4><i class="fa-solid fa-fire"></i> Google Cloud Firestore</h4>
+                        <p class="lang-en">Stores verified leaderboard scores, total stars, completion times, and public player names protected by server-side security rules.</p>
+                        <p class="lang-vi">Lưu trữ điểm bảng xếp hạng, tổng sao, thời gian hoàn thành và tên hiển thị công khai, được bảo vệ bởi quy tắc bảo mật phía máy chủ.</p>
+                    </div>
+                    <div class="card-item">
+                        <h4><i class="fa-brands fa-google-play"></i> Google Play Games Services</h4>
+                        <p class="lang-en">Optional Android gaming services integration when enabled for platform leaderboard support.</p>
+                        <p class="lang-vi">Tích hợp dịch vụ trò chơi Android tùy chọn khi được kích hoạt cho bảng xếp hạng nền tảng.</p>
                     </div>
                 </div>
             </section>
 
-            <!-- Section 4: Data Security -->
+            <!-- Section 5: Data Security & Children's Privacy -->
             <section id="security" class="section-block">
                 <h2 class="section-title">
                     <i class="fa-solid fa-lock"></i>
-                    <span class="lang-en">4. Data Security & Children's Privacy</span>
-                    <span class="lang-vi">4. Bảo Mật Dữ Liệu & Quyền Trẻ Em</span>
+                    <span class="lang-en">5. Data Security, Retention &amp; Children's Privacy</span>
+                    <span class="lang-vi">5. Bảo Mật Dữ Liệu, Lưu Trữ &amp; Quyền Trẻ Em</span>
                 </h2>
 
                 <p class="lang-en">
-                    <strong>Data Protection:</strong> All cloud communication between Arrowbound and Firebase/Google Play Games uses encrypted HTTPS/TLS protocols. 
+                    <strong>Data Security:</strong> All network communication between Arrowbound, Firebase, and advertising partners is encrypted in transit using HTTPS/TLS.
                 </p>
                 <p class="lang-vi">
-                    <strong>Bảo vệ dữ liệu:</strong> Mọi truyền tải dữ liệu giữa Arrowbound và Firebase/Google Play Games đều được mã hóa bằng giao thức HTTPS/TLS an toàn.
+                    <strong>Bảo mật dữ liệu:</strong> Mọi kết nối mạng giữa Arrowbound, Firebase và các đối tác quảng cáo đều được mã hóa trên đường truyền bằng giao thức HTTPS/TLS.
                 </p>
 
                 <p class="lang-en">
-                    <strong>Children's Privacy:</strong> Arrowbound is a family-friendly puzzle game suitable for players of all ages. We do not knowingly collect personal identifiable information from children under 13.
+                    <strong>Data Retention:</strong> Local save data remains on your device until you clear app data or uninstall Arrowbound. Cloud leaderboard entries remain stored until you request deletion.
                 </p>
                 <p class="lang-vi">
-                    <strong>Quyền trẻ em:</strong> Arrowbound là trò chơi giải đố lành mạnh phù hợp với mọi lứa tuổi. Chúng tôi không thu thập thông tin nhận dạng cá nhân từ trẻ em dưới 13 tuổi.
+                    <strong>Thời gian lưu trữ:</strong> Dữ liệu lưu cục bộ tồn tại trên thiết bị cho đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ cài đặt Arrowbound. Điểm trên bảng xếp hạng đám mây được lưu cho đến khi bạn gửi yêu cầu xóa.
+                </p>
+
+                <p class="lang-en">
+                    <strong>Children's Privacy:</strong> Arrowbound is not directed to children under the age of 13 (or the minimum digital consent age in your country). We do not knowingly collect personal identifiable information from children under 13. If you believe a child has provided personal data, please contact us immediately for prompt deletion.
+                </p>
+                <p class="lang-vi">
+                    <strong>Quyền riêng tư của trẻ em:</strong> Arrowbound không hướng tới đối tượng trẻ em dưới 13 tuổi (hoặc độ tuổi tối thiểu theo quy định tại quốc gia của bạn). Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi. Nếu phát hiện trẻ em đã cung cấp dữ liệu cá nhân, vui lòng liên hệ ngay để chúng tôi xóa kịp thời.
+                </p>
+
+                <p class="lang-en">
+                    <strong>Changes to This Policy:</strong> We may update this Privacy Policy periodically to reflect new features, SDK updates, or legal requirements. Updates take effect when published on this page.
+                </p>
+                <p class="lang-vi">
+                    <strong>Thay đổi chính sách:</strong> Chúng tôi có thể cập nhật Chính sách Bảo mật này định kỳ khi bổ sung tính năng, SDK mới hoặc yêu cầu pháp lý. Bản cập nhật có hiệu lực ngay khi được đăng tải tại trang này.
                 </p>
             </section>
 
-            <!-- Section 5: User Rights & Contact -->
+            <!-- Section 6: Data Deletion & Contact -->
             <section id="contact" class="section-block">
                 <div class="contact-box">
-                    <h3 class="lang-en">Have Questions or Want to Delete Data?</h3>
-                    <h3 class="lang-vi">Bạn Có Thắc Mắc Hoặc Muốn Xóa Dữ Liệu?</h3>
+                    <h3 class="lang-en">Account &amp; Data Deletion Requests</h3>
+                    <h3 class="lang-vi">Yêu Cầu Xóa Tài Khoản &amp; Dữ Liệu</h3>
 
-                    <p class="lang-en">You have the right to request deletion of your leaderboard entries or account data at any time. Contact GUNGSA STUDIO support team below.</p>
-                    <p class="lang-vi">Bạn có quyền yêu cầu xóa điểm xếp hạng hoặc dữ liệu tài khoản bất kỳ lúc nào. Hãy liên hệ với đội ngũ GUNGSA STUDIO qua email dưới đây.</p>
+                    <p class="lang-en">You have the right to request access to or permanent deletion of your Firebase account and public leaderboard records at any time. Email GUNGSA STUDIO with your public player name (or Google account email used in-app) and we will process your request within 7 business days.</p>
+                    <p class="lang-vi">Bạn có quyền yêu cầu truy cập hoặc xóa vĩnh viễn tài khoản Firebase và toàn bộ điểm bảng xếp hạng của mình bất kỳ lúc nào. Hãy gửi email cho GUNGSA STUDIO kèm tên người chơi công khai (hoặc email Google đã dùng đăng nhập), chúng tôi sẽ xử lý trong vòng 7 ngày làm việc.</p>
 
-                    <a href="mailto:bookingforjob.dev@gmail.com" class="email-link">
+                    <a href="mailto:bookingforjob.dev@gmail.com?subject=Arrowbound%20Data%20Deletion%20Request" class="email-link">
                         <i class="fa-solid fa-envelope"></i>
                         <span>bookingforjob.dev@gmail.com</span>
                     </a>
@@ -736,13 +766,11 @@
 
         </main>
 
-        <!-- Footer -->
         <footer>
             <p>© 2026 GUNGSA STUDIO. All rights reserved. Arrowbound Puzzle Game.</p>
         </footer>
     </div>
 
-    <!-- JavaScript for Language Toggle -->
     <script>
         let currentLang = 'en';
 
