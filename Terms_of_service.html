@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Arrowbound | GUNGSA STUDIO</title>
+    <meta name="description" content="Official Terms of Service for Arrowbound mobile puzzle game developed by GUNGSA STUDIO.">
+    <meta name="keywords" content="Arrowbound, Terms of Service, Gungsa Studio, Mobile Game, Puzzle, Rules">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-deepnight: #0E0C1D;
+            --bg-night: #17142B;
+            --bg-plum: #302552;
+            --color-paper: #FFF9ED;
+            --color-paper-alt: #FFF3D8;
+            --color-ink: #27223B;
+            --color-ink-muted: #574B68;
+            --color-gold: #FFCD67;
+            --color-gold-dark: #D49D28;
+            --color-lavender: #A991FF;
+            --color-border-plaque: #744968;
+            --color-mint: #52D6B8;
+            --color-coral: #FF6F91;
+
+            --font-heading: 'Outfit', sans-serif;
+            --font-body: 'Plus Jakarta Sans', sans-serif;
+
+            --shadow-plaque: 0 12px 32px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(116, 73, 104, 0.3);
+            --shadow-gold-glow: 0 0 25px rgba(255, 205, 103, 0.35);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: var(--bg-deepnight);
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(169, 145, 255, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 85% 85%, rgba(255, 205, 103, 0.12) 0%, transparent 45%),
+                radial-gradient(circle at 50% 50%, rgba(48, 37, 82, 0.5) 0%, transparent 70%);
+            background-attachment: fixed;
+            color: var(--color-paper);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding-bottom: 60px;
+            overflow-x: hidden;
+        }
+
+        .ambient-bg {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none; z-index: 0; overflow: hidden;
+        }
+
+        .star-particle {
+            position: absolute; background: var(--color-gold); border-radius: 50%;
+            opacity: 0.3; animation: pulse-star 4s infinite ease-in-out;
+        }
+
+        @keyframes pulse-star {
+            0%, 100% { transform: scale(1); opacity: 0.2; }
+            50% { transform: scale(1.6); opacity: 0.7; box-shadow: 0 0 10px var(--color-gold); }
+        }
+
+        .container {
+            max-width: 900px; width: 100%; margin: 0 auto; padding: 0 24px;
+            position: relative; z-index: 1;
+        }
+
+        header { padding: 50px 0 30px; text-align: center; }
+
+        .brand-badge {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: rgba(116, 73, 104, 0.35); border: 1.5px solid var(--color-border-plaque);
+            padding: 8px 18px; border-radius: 30px; font-family: var(--font-heading);
+            font-size: 0.85rem; font-weight: 700; letter-spacing: 1.5px;
+            color: var(--color-gold); text-transform: uppercase; margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); backdrop-filter: blur(8px);
+        }
+
+        .brand-badge i { font-size: 1rem; color: var(--color-lavender); }
+
+        h1.title {
+            font-family: var(--font-heading); font-size: 3rem; font-weight: 900; letter-spacing: 1px;
+            background: linear-gradient(135deg, #FFFFFF 0%, var(--color-paper-alt) 50%, var(--color-gold) 100%);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-bottom: 12px; text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .subtitle { color: var(--color-lavender); font-size: 1.1rem; font-weight: 500; margin-bottom: 24px; }
+
+        .meta-bar {
+            display: flex; align-items: center; justify-content: center;
+            gap: 16px; flex-wrap: wrap; margin-bottom: 30px;
+        }
+
+        .meta-pill {
+            display: flex; align-items: center; gap: 8px;
+            background: rgba(23, 20, 43, 0.8); border: 1px solid rgba(169, 145, 255, 0.3);
+            padding: 6px 16px; border-radius: 20px; font-size: 0.88rem; color: var(--color-paper);
+        }
+
+        .meta-pill i { color: var(--color-gold); }
+
+        .lang-toggle {
+            cursor: pointer; background: linear-gradient(135deg, var(--bg-plum) 0%, var(--bg-night) 100%);
+            border: 2px solid var(--color-gold); color: var(--color-gold);
+            padding: 8px 20px; border-radius: 25px; font-family: var(--font-heading);
+            font-weight: 800; font-size: 0.9rem; letter-spacing: 1px;
+            transition: all 0.25s ease; box-shadow: var(--shadow-gold-glow);
+            display: inline-flex; align-items: center; gap: 8px;
+        }
+
+        .lang-toggle:hover {
+            transform: translateY(-2px) scale(1.03); background: var(--color-gold);
+            color: var(--color-ink); box-shadow: 0 0 30px rgba(255, 205, 103, 0.6);
+        }
+
+        .quick-nav {
+            display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 40px;
+        }
+
+        .nav-btn {
+            text-decoration: none; color: var(--color-paper); background: rgba(48, 37, 82, 0.6);
+            border: 1px solid rgba(116, 73, 104, 0.5); padding: 8px 16px; border-radius: 12px;
+            font-size: 0.88rem; font-weight: 600; transition: all 0.2s ease;
+        }
+
+        .nav-btn:hover {
+            background: var(--color-border-plaque); border-color: var(--color-gold);
+            color: var(--color-gold); transform: translateY(-2px);
+        }
+
+        .content-plaque {
+            background: var(--color-paper); color: var(--color-ink);
+            border: 3px solid var(--color-border-plaque); border-radius: 28px;
+            padding: 44px; box-shadow: var(--shadow-plaque); position: relative; overflow: hidden;
+        }
+
+        .content-plaque::before {
+            content: ''; position: absolute; top: 8px; left: 8px; right: 8px; bottom: 8px;
+            border: 1.5px dashed rgba(116, 73, 104, 0.25); border-radius: 20px; pointer-events: none;
+        }
+
+        .section-block { margin-bottom: 36px; position: relative; }
+        .section-block:last-child { margin-bottom: 0; }
+
+        .section-title {
+            font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--color-ink);
+            display: flex; align-items: center; gap: 12px; margin-bottom: 16px;
+            padding-bottom: 10px; border-bottom: 2px solid rgba(116, 73, 104, 0.15);
+        }
+
+        .section-title i {
+            color: #744968; background: #FFF3D8; width: 42px; height: 42px; border-radius: 12px;
+            display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
+            border: 1px solid rgba(116, 73, 104, 0.3); flex-shrink: 0;
+        }
+
+        p { font-size: 1rem; line-height: 1.7; color: var(--color-ink-muted); margin-bottom: 14px; word-wrap: break-word; }
+        p strong { color: var(--color-ink); }
+        a.policy-link { color: #744968; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+        a.policy-link:hover { color: var(--color-ink); }
+
+        .badge-list { list-style: none; margin: 16px 0; }
+        .badge-list li {
+            display: flex; align-items: flex-start; gap: 12px;
+            margin-bottom: 12px; font-size: 0.96rem; color: var(--color-ink-muted);
+        }
+        .badge-list li i {
+            color: #52D6B8; background: #27223B; width: 22px; height: 22px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 0.75rem; margin-top: 3px; flex-shrink: 0;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, var(--bg-night) 0%, var(--bg-plum) 100%);
+            color: var(--color-paper); border: 2px solid var(--color-gold); border-radius: 20px;
+            padding: 28px; text-align: center; margin-top: 40px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-box h3 { font-family: var(--font-heading); font-size: 1.4rem; font-weight: 800; color: var(--color-gold); margin-bottom: 8px; }
+        .contact-box p { color: var(--color-paper); opacity: 0.9; margin-bottom: 18px; }
+
+        .email-link {
+            display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+            background: var(--color-gold); color: var(--color-ink); text-decoration: none;
+            padding: 12px 24px; border-radius: 30px; font-family: var(--font-heading);
+            font-weight: 800; font-size: 1rem; transition: all 0.2s ease;
+            box-shadow: 0 4px 15px rgba(255, 205, 103, 0.4); word-break: break-all;
+        }
+
+        .email-link:hover { transform: scale(1.04); background: #FFFFFF; color: var(--bg-deepnight); }
+
+        footer { text-align: center; margin-top: 45px; color: var(--color-lavender); font-size: 0.9rem; opacity: 0.8; }
+        footer p { color: var(--color-lavender); }
+        .lang-vi { display: none; }
+
+        @media (max-width: 768px) {
+            .container { padding: 0 14px; }
+            header { padding: 30px 0 20px; }
+            h1.title { font-size: 2.2rem; }
+            .content-plaque { padding: 24px 16px; border-width: 2px; border-radius: 20px; }
+            .section-title { font-size: 1.2rem; }
+            .section-title i { width: 34px; height: 34px; font-size: 0.9rem; }
+            .email-link { width: 100%; font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ambient-bg">
+        <div class="star-particle" style="top: 10%; left: 15%; width: 6px; height: 6px; animation-delay: 0s;"></div>
+        <div class="star-particle" style="top: 25%; left: 80%; width: 8px; height: 8px; animation-delay: 1.2s;"></div>
+        <div class="star-particle" style="top: 60%; left: 10%; width: 5px; height: 5px; animation-delay: 2.5s;"></div>
+        <div class="star-particle" style="top: 75%; left: 85%; width: 7px; height: 7px; animation-delay: 0.8s;"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="brand-badge">
+                <i class="fa-solid fa-feather-pointed"></i> GUNGSA STUDIO
+            </div>
+            <h1 class="title">ARROWBOUND</h1>
+            <p class="subtitle lang-en">Official Terms of Service</p>
+            <p class="subtitle lang-vi">Điều Khoản Dịch Vụ Chính Thức</p>
+
+            <div class="meta-bar">
+                <div class="meta-pill">
+                    <i class="fa-regular fa-calendar-check"></i>
+                    <span class="lang-en">Effective: December 3, 2026</span>
+                    <span class="lang-vi">Hiệu lực: 03 Tháng 12, 2026</span>
+                </div>
+                <div class="meta-pill">
+                    <i class="fa-solid fa-file-contract"></i>
+                    <span class="lang-en">Arrowbound Android App</span>
+                    <span class="lang-vi">Ứng dụng Android Arrowbound</span>
+                </div>
+
+                <button class="lang-toggle" onclick="toggleLanguage()">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="lang-btn-text">Tiếng Việt</span>
+                </button>
+            </div>
+
+            <div class="quick-nav">
+                <a href="#acceptance" class="nav-btn lang-en">Agreement</a>
+                <a href="#acceptance" class="nav-btn lang-vi">Chấp thuận</a>
+
+                <a href="#license" class="nav-btn lang-en">License &amp; Items</a>
+                <a href="#license" class="nav-btn lang-vi">Bản quyền &amp; Vật phẩm</a>
+
+                <a href="#fair-play" class="nav-btn lang-en">Fair Play</a>
+                <a href="#fair-play" class="nav-btn lang-vi">Chơi công bằng</a>
+
+                <a href="#ads" class="nav-btn lang-en">Ads &amp; Online</a>
+                <a href="#ads" class="nav-btn lang-vi">Quảng cáo &amp; Mạng</a>
+
+                <a href="#liability" class="nav-btn lang-en">Liability</a>
+                <a href="#liability" class="nav-btn lang-vi">Trách nhiệm</a>
+
+                <a href="#contact" class="nav-btn lang-en">Contact</a>
+                <a href="#contact" class="nav-btn lang-vi">Liên hệ</a>
+            </div>
+        </header>
+
+        <main class="content-plaque">
+
+            <!-- Section 1: Acceptance -->
+            <section id="acceptance" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-handshake"></i>
+                    <span class="lang-en">1. Acceptance of Terms</span>
+                    <span class="lang-vi">1. Chấp Thuận Điều Khoản</span>
+                </h2>
+                <p class="lang-en">
+                    By downloading, installing, or playing <strong>Arrowbound</strong> (package <code>com.gungsastudio.arrows</code>), developed by <strong>GUNGSA STUDIO</strong>, you agree to be bound by these Terms of Service and our <a class="policy-link" href="./Privacy_policy.html">Privacy Policy</a>. If you do not agree with these terms, please discontinue use and uninstall the app.
+                </p>
+                <p class="lang-vi">
+                    Khi tải xuống, cài đặt hoặc chơi <strong>Arrowbound</strong> (gói ứng dụng <code>com.gungsastudio.arrows</code>) do <strong>GUNGSA STUDIO</strong> phát triển, bạn đồng ý tuân thủ các Điều khoản Dịch vụ này cùng <a class="policy-link" href="./Privacy_policy.html">Chính Sách Bảo Mật</a> của chúng tôi. Nếu không đồng ý, vui lòng ngừng sử dụng và gỡ cài đặt ứng dụng.
+                </p>
+                <p class="lang-en">
+                    You must meet the minimum age required in your country (at least 13 years old, or with parental/guardian consent where applicable) to use online accounts and leaderboard features.
+                </p>
+                <p class="lang-vi">
+                    Bạn cần đáp ứng độ tuổi tối thiểu theo quy định tại quốc gia của mình (từ 13 tuổi trở lên, hoặc có sự đồng ý của phụ huynh/người giám hộ) để sử dụng tài khoản trực tuyến và bảng xếp hạng.
+                </p>
+            </section>
+
+            <!-- Section 2: License & Virtual Items -->
+            <section id="license" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-award"></i>
+                    <span class="lang-en">2. Limited License &amp; Virtual Rewards</span>
+                    <span class="lang-vi">2. Giấy Phép Sử Dụng &amp; Phần Thưởng Ảo</span>
+                </h2>
+                <p class="lang-en">
+                    GUNGSA STUDIO grants you a personal, non-exclusive, non-transferable, revocable license to install and play Arrowbound solely for non-commercial personal entertainment.
+                </p>
+                <p class="lang-vi">
+                    GUNGSA STUDIO cấp cho bạn quyền sử dụng cá nhân, không độc quyền, không thể chuyển nhượng và có thể thu hồi để cài đặt và chơi Arrowbound cho mục đích giải trí cá nhân phi thương mại.
+                </p>
+                <p class="lang-en">
+                    In-game virtual rewards—such as <strong>Hint Tickets</strong>, bonus lives, stars, and unlockable visual themes (e.g., <strong>Aurora Palette</strong>)—have no real-world monetary value, cannot be redeemed for cash, and may be adjusted or reset if game data is cleared or rules are violated.
+                </p>
+                <p class="lang-vi">
+                    Các phần thưởng ảo trong game—bao gồm <strong>Vé gợi ý</strong>, mạng chơi thêm, sao và bộ màu mở khóa (như <strong>Cực quang / Aurora</strong>)—không có giá trị quy đổi tiền mặt, không thể giao dịch bên ngoài và có thể thay đổi hoặc mất đi nếu bạn xóa dữ liệu ứng dụng hoặc vi phạm quy định.
+                </p>
+            </section>
+
+            <!-- Section 3: Accounts & Fair Play -->
+            <section id="fair-play" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <span class="lang-en">3. Fair Play, Accounts &amp; Prohibited Conduct</span>
+                    <span class="lang-vi">3. Chơi Công Bằng, Tài Khoản &amp; Hành Vi Bị Cấm</span>
+                </h2>
+                <p class="lang-en">To keep Arrowbound's World Ranking fair and enjoyable for everyone, you agree NOT to:</p>
+                <p class="lang-vi">Để giữ cho Bảng Xếp Hạng Thế Giới của Arrowbound công bằng và lành mạnh, bạn đồng ý KHÔNG thực hiện các hành vi sau:</p>
+
+                <ul class="badge-list">
+                    <li>
+                        <i class="fa-solid fa-ban"></i>
+                        <div>
+                            <strong class="lang-en">Reverse Engineering &amp; Tampering:</strong>
+                            <strong class="lang-vi">Dịch ngược &amp; Can thiệp ứng dụng:</strong>
+                            <span class="lang-en"> Decompile, modify, repackage, bypass advertisements, or redistribute modified versions of the Arrowbound APK/AAB.</span>
+                            <span class="lang-vi"> Dịch ngược, chỉnh sửa, đóng gói lại, chặn/vượt qua quảng cáo trái phép hoặc phát tán bản mod của Arrowbound.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-ban"></i>
+                        <div>
+                            <strong class="lang-en">Leaderboard Manipulation:</strong>
+                            <strong class="lang-vi">Gian lận Bảng xếp hạng:</strong>
+                            <span class="lang-en"> Use scripts, bots, memory editors, or forged API calls to submit fake scores, stars, or completion times.</span>
+                            <span class="lang-vi"> Sử dụng bot, công cụ can thiệp bộ nhớ hoặc gọi API giả mạo để gửi điểm, số sao hoặc thời gian gian lận.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-ban"></i>
+                        <div>
+                            <strong class="lang-en">Inappropriate Player Names:</strong>
+                            <strong class="lang-vi">Tên người chơi không phù hợp:</strong>
+                            <span class="lang-en"> Choose abusive, offensive, hateful, or impersonating display names on public leaderboards.</span>
+                            <span class="lang-vi"> Đặt tên hiển thị có nội dung phản cảm, xúc phạm, thù ghét hoặc giả mạo người khác trên bảng xếp hạng công khai.</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <p class="lang-en">
+                    GUNGSA STUDIO reserves the right to remove fraudulent leaderboard entries or restrict online access without prior notice if violations are detected.
+                </p>
+                <p class="lang-vi">
+                    GUNGSA STUDIO có quyền xóa các bản ghi bảng xếp hạng gian lận hoặc hạn chế quyền truy cập trực tuyến mà không cần báo trước khi phát hiện vi phạm.
+                </p>
+            </section>
+
+            <!-- Section 4: Ads & Internet -->
+            <section id="ads" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-wifi"></i>
+                    <span class="lang-en">4. Advertisements &amp; Internet Connectivity</span>
+                    <span class="lang-vi">4. Quảng Cáo &amp; Kết Nối Internet</span>
+                </h2>
+                <p class="lang-en">
+                    Arrowbound is offered free of charge and supported by third-party advertisements (mediated via Google AdMob and partner ad networks). An active internet connection is required to launch, sync world rankings, and display ads. GUNGSA STUDIO is not responsible for the content, products, or external websites linked within third-party advertisements.
+                </p>
+                <p class="lang-vi">
+                    Arrowbound được cung cấp miễn phí và duy trì thông qua quảng cáo bên thứ ba (thông qua Google AdMob và các đối tác trung gian). Ứng dụng yêu cầu kết nối Internet ổn định để khởi chạy, đồng bộ bảng xếp hạng và tải quảng cáo. GUNGSA STUDIO không chịu trách nhiệm về nội dung, sản phẩm hoặc trang web bên ngoài xuất hiện trong quảng cáo của bên thứ ba.
+                </p>
+            </section>
+
+            <!-- Section 5: IP & Liability -->
+            <section id="liability" class="section-block">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span class="lang-en">5. Intellectual Property, Disclaimer &amp; Updates</span>
+                    <span class="lang-vi">5. Sở Hữu Trí Tuệ, Miễn Trừ Trách Nhiệm &amp; Cập Nhật</span>
+                </h2>
+                <p class="lang-en">
+                    <strong>Intellectual Property:</strong> All puzzles, visual assets, icons, audio effects, music, code, and trademarks in Arrowbound are the exclusive property of <strong>GUNGSA STUDIO</strong> and protected by applicable copyright laws.
+                </p>
+                <p class="lang-vi">
+                    <strong>Sở hữu trí tuệ:</strong> Toàn bộ màn chơi giải đố, đồ họa, biểu tượng, âm thanh, nhạc nền, mã nguồn và nhãn hiệu trong Arrowbound thuộc quyền sở hữu độc quyền của <strong>GUNGSA STUDIO</strong> và được bảo vệ theo luật bản quyền.
+                </p>
+                <p class="lang-en">
+                    <strong>"As-Is" Service &amp; Limitation of Liability:</strong> Arrowbound is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind. To the fullest extent permitted by law, GUNGSA STUDIO shall not be liable for any indirect, incidental, or consequential damages, including data loss resulting from device failure, uninstallation, or network interruption.
+                </p>
+                <p class="lang-vi">
+                    <strong>Cung cấp "Nguyên trạng" &amp; Giới hạn trách nhiệm:</strong> Arrowbound được cung cấp theo nguyên trạng và khả năng sẵn có. Trong phạm vi tối đa pháp luật cho phép, GUNGSA STUDIO không chịu trách nhiệm đối với các thiệt hại gián tiếp hoặc mất dữ liệu cục bộ do lỗi thiết bị, gỡ cài đặt hoặc gián đoạn mạng.
+                </p>
+                <p class="lang-en">
+                    <strong>Changes to Terms:</strong> We may update these Terms of Service from time to time. Continued use of Arrowbound after changes are posted constitutes acceptance of the revised Terms.
+                </p>
+                <p class="lang-vi">
+                    <strong>Thay đổi điều khoản:</strong> Chúng tôi có thể cập nhật Điều khoản Dịch vụ định kỳ. Việc bạn tiếp tục sử dụng Arrowbound sau khi cập nhật đồng nghĩa với việc chấp thuận các điều khoản mới.
+                </p>
+            </section>
+
+            <!-- Section 6: Contact -->
+            <section id="contact" class="section-block">
+                <div class="contact-box">
+                    <h3 class="lang-en">Questions About These Terms?</h3>
+                    <h3 class="lang-vi">Có Thắc Mắc Về Điều Khoản Dịch Vụ?</h3>
+
+                    <p class="lang-en">If you have any questions regarding these Terms of Service or need support, please reach out to GUNGSA STUDIO below.</p>
+                    <p class="lang-vi">Nếu bạn có bất kỳ câu hỏi nào liên quan đến Điều khoản Dịch vụ hoặc cần hỗ trợ, vui lòng liên hệ đội ngũ GUNGSA STUDIO qua email dưới đây.</p>
+
+                    <a href="mailto:bookingforjob.dev@gmail.com?subject=Arrowbound%20Terms%20of%20Service%20Inquiry" class="email-link">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>bookingforjob.dev@gmail.com</span>
+                    </a>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2026 GUNGSA STUDIO. All rights reserved. Arrowbound Puzzle Game.</p>
+        </footer>
+    </div>
+
+    <script>
+        let currentLang = 'en';
+        function toggleLanguage() {
+            const enElements = document.querySelectorAll('.lang-en');
+            const viElements = document.querySelectorAll('.lang-vi');
+            const btnText = document.getElementById('lang-btn-text');
+            if (currentLang === 'en') {
+                enElements.forEach(el => el.style.display = 'none');
+                viElements.forEach(el => el.style.display = 'inline-block');
+                btnText.textContent = 'English';
+                currentLang = 'vi';
+            } else {
+                viElements.forEach(el => el.style.display = 'none');
+                enElements.forEach(el => el.style.display = 'inline-block');
+                btnText.textContent = 'Tiếng Việt';
+                currentLang = 'en';
+            }
+        }
+    </script>
+</body>
+</html>
